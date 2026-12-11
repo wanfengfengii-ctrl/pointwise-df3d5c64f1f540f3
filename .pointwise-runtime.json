@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "verify": ["python3", "-m", "voicecard_verify"],
+  "demo": ["python3", "-m", "voicecard_demo"]
+}
